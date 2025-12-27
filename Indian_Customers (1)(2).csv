@@ -1,0 +1,151 @@
+Name,Age,Total_Purchase,Account_Manager,Years,Num_Sites,Onboard_Date,Location,Company,Churn
+Mannat Ghosh,55,255359.8,Neysa Raja,10.4,3,2020-02-01,Haldia,Grover Inc,No
+Manikya Tara,42,210804.82,Lakshay Sane,18.8,1,2023-02-24,Thoothukudi,Chaudhuri Group,No
+Romil Gala,28,281928.92,Kavya Mani,8.3,9,2020-03-26,Amroha,"Dada, Sankaran and Sarna",No
+Madhup Kumar,26,292319.9,Manikya Sood,9.8,7,2015-02-11,Meerut,Bhakta-Sankaran,Yes
+Raghav Kaul,54,405819.88,Eshani Dash,4.8,10,2020-04-22,Rajpur Sonarpur,Banik LLC,No
+Devansh Edwin,48,126934.53,Eshani Keer,9.1,3,2022-05-08,Berhampur,"Seshadri, Viswanathan and Kalla",No
+Yuvaan Sur,47,387865.76,Onkar Ramachandran,14.2,7,2023-06-30,Ratlam,Shah Ltd,Yes
+Yuvraj  Zachariah,24,107504.81,Azad Thaman,12.7,2,2022-11-17,Panihati,Mani Group,No
+Riya Upadhyay,24,44590.42,Pihu Krishnamurthy,8.8,10,2018-09-21,Aurangabad,"Chowdhury, Ganesan and Chawla",No
+Damini Lata,26,234381.74,Madhup Agate,3.1,12,2015-10-12,Bhiwani,"Rastogi, Varkey and Rama",Yes
+Kaira Sami,28,92657.5,Nayantara Varkey,14.3,6,2022-12-20,Ahmednagar,"Mane, Loyal and Rao",Yes
+Bhavin Aggarwal,47,113283.93,Himmat Brahmbhatt,17.6,4,2020-11-01,Karawal Nagar,"Shenoy, Ramachandran and Garde",Yes
+Amani Shah,32,151595.37,Kaira Halder,5.5,4,2021-03-04,Nashik,Bhat-Bala,Yes
+Onkar Basu,30,294599.35,Taimur Khurana,13.3,4,2024-01-31,Udupi,Sharaf LLC,Yes
+Divij Rastogi,44,498625.22,Darshit Desai,13.8,14,2021-04-14,Ranchi,Sarna Inc,Yes
+Yashvi Rajan,41,279029.79,Hazel Kamdar,1.6,1,2019-02-09,Gudivada,"Seth, Vala and Barad",No
+Anya Dhaliwal,59,223810.93,Kiara Soni,15.4,14,2020-02-28,Maheshtala,Shroff-Johal,Yes
+Ishaan Wason,60,415906.61,Shalv Chaudhry,5.7,4,2017-11-24,Dewas,Kala Ltd,Yes
+Advika Jani,64,190601.06,Jiya Sawhney,5.2,1,2021-03-23,Ulhasnagar,Vala-Balan,Yes
+Ranbir Dugar,61,366930.78,Anahi Vohra,7.4,15,2017-09-03,Tiruvottiyur,Barman-Dalal,Yes
+Manjari Baria,64,165504.68,Anahi Solanki,16,11,2019-03-28,Nashik,"Tripathi, Sanghvi and Baria",Yes
+Yasmin Kala,18,104643.82,Yuvraj  Dubey,1.7,1,2022-07-27,Sikar,Batta Ltd,No
+Shalv Sachdeva,23,418442.66,Anaya Baral,16.9,4,2017-10-05,Amroha,Sen-Barman,No
+Shalv Saraf,32,252490.14,Kimaya Bala,19.5,1,2016-01-26,New Delhi,Ramesh and Sons,No
+Tarini Aurora,20,427646.75,Madhav Srinivas,8,13,2019-02-04,Machilipatnam,Master-Ramesh,No
+Ishita Wagle,27,11263.21,Rati Dixit,11.8,1,2015-02-21,Bhilai,Bahri-Iyengar,No
+Shanaya Agarwal,30,231932.79,Manikya Gandhi,15.2,8,2020-06-22,Faridabad,Ravi-Edwin,No
+Siya Ratti,31,314198.29,Zeeshan Kumer,11.4,10,2024-04-14,Deoghar,"Gill, Gera and Sura",No
+Azad Zacharia,34,36321.13,Tara Zacharia,9.3,9,2021-11-09,Sagar,Kapur Inc,No
+Adira Bedi,44,176622.84,Tara Kale,5.5,2,2019-01-30,Rajkot,"Suresh, Rau and Shan",No
+Divij Kulkarni,45,157043.8,Navya Kaul,19.7,14,2018-02-27,Korba,Kannan-Issac,Yes
+Aayush Chhabra,26,112073.21,Nishith Sura,17.2,10,2016-03-22,Bhiwandi,Shah-Issac,No
+Ishita Sagar,41,455332.48,Ela Talwar,3.4,3,2018-04-22,Kamarhati,Shere-Kannan,No
+Krish Dhillon,44,455243.17,Nirvaan Bala,11.4,14,2016-05-27,Chapra,"Jani, Lad and Virk",No
+Mohanlal Grover,19,361646.83,Tara Kunda,16,4,2017-07-08,Indore,"Gopal, Bhatia and Sabharwal",Yes
+Ehsaan Sehgal,55,448665.44,Darshit Dutta,15.1,6,2019-02-19,Shivpuri,"Raju, Khatri and Goyal",No
+Hunar Ravi,34,236011.82,Mannat Atwal,17.3,2,2021-05-14,Bhatpara,Chada-Tiwari,Yes
+Ira Ratti,42,274100.92,Gokul Comar,9.4,3,2020-12-24,Hazaribagh,Lanka-Ganesh,No
+Samarth Rajagopalan,57,152891.8,Ritvik Roy,17.2,12,2024-06-21,Serampore,Dua-Bhalla,Yes
+Lavanya Mann,38,287405.52,Parinaaz Sheth,11.9,14,2016-11-06,Ghaziabad,Rajagopal Inc,No
+Reyansh Sabharwal,55,98074.74,Hiran Sen,3.1,14,2015-03-02,Bhavnagar,"Bahl, Tella and Kapadia",No
+Divij Wable,45,122150.49,Nishith Sheth,17.4,8,2017-12-27,Nandyal,"Vasa, Babu and Shah",No
+Krish Konda,25,405237.66,Adira Suresh,11.2,9,2018-03-06,Begusarai,Tripathi-Garg,No
+Ojas Lal,62,71981.17,Divyansh Goswami,3.9,1,2023-06-16,Tirunelveli,"Goyal, Luthra and Ganguly",Yes
+Aarav Dutt,29,105967.62,Dishani Sampath,18,1,2022-06-10,Secunderabad,Viswanathan Group,Yes
+Romil Bhakta,30,122100.93,Taran Kari,16.5,5,2017-10-16,Sonipat,Gade-Loke,No
+Emir Keer,51,439439.92,Hrishita Subramaniam,3.8,12,2024-06-07,Bihar Sharif,Chakraborty-Bhatia,Yes
+Adira Chhabra,59,204586.92,Damini Chandran,2.9,14,2019-07-29,Junagadh,"Wagle, Dewan and Bedi",No
+Eshani Chaudhry,42,164507.53,Tara Sura,14.2,13,2017-12-25,Bally,Bath-Dalal,Yes
+Tanya Krish,33,51921.04,Neysa Chana,10.4,1,2017-10-21,Raurkela Industrial Township,Bhargava PLC,No
+Sara Bajwa,32,217606,Dhanuk Chana,11.3,10,2018-12-11,Pune,Raju Inc,No
+Shray Singh,28,232967.58,Yuvraj  Varughese,19,5,2016-10-11,Avadi,Bedi-Luthra,No
+Manjari Kota,53,193235.36,Riya Bora,11.5,14,2024-01-31,Pallavaram,Sani-Roy,No
+Kismat Gola,28,210755.47,Alisha Raja,3.8,13,2023-04-21,Bhilai,Deo-Chander,No
+Ira Gupta,23,359286.42,Anika Seth,19,14,2021-02-21,Katihar,"Grover, Suresh and Kota",No
+Nitara Bora,65,477846.88,Vihaan Dasgupta,1.4,10,2021-11-12,Ichalkaranji,Srinivas Group,No
+Dharmajan Batta,57,92894.91,Vihaan Guha,18.1,4,2017-02-11,Sambalpur,"Kant, Thakkar and Bail",No
+Tiya Gala,43,389621.33,Yasmin Andra,19,15,2019-03-01,Katihar,Sahni-Bahri,No
+Anvi Raja,56,453497.97,Madhav Char,18.5,14,2022-08-28,Bhatpara,Thakur-Chaudry,No
+Seher Ramesh,26,86629.48,Indranil Kannan,7,5,2024-07-24,Berhampur,Mangal Group,No
+Stuvan Jha,50,42909.88,Dishani Krishnamurthy,4.1,7,2018-08-13,Danapur,"Tak, Saraf and Sant",No
+Charvi Kamdar,43,196648.93,Yakshit Kapadia,11.2,13,2020-07-16,Sonipat,Talwar-Ben,Yes
+Shray Sanghvi,34,464514.66,Armaan Char,3.2,9,2018-01-30,Ghaziabad,"Mandal, Devan and Gala",No
+Samaira Ravi,59,305918.18,Ehsaan Sarma,15.9,9,2016-05-01,Malegaon,"Sridhar, Sabharwal and Garde",Yes
+Ira Sawhney,26,48500.36,Charvi Jani,18.2,15,2023-06-19,Machilipatnam,Halder LLC,No
+Mannat Mahal,29,6322,Dharmajan Chaudhari,17.6,10,2022-02-13,Jaipur,"Dasgupta, Suri and Ahuja",Yes
+Advik Basu,44,412529.69,Ritvik Mani,10.8,1,2024-03-22,Sangli-Miraj & Kupwad,Barad Ltd,Yes
+Raunak Ghosh,42,368636.81,Indrajit Bala,7.6,6,2021-04-14,Panihati,Kurian PLC,Yes
+Ivan Dada,46,202401.46,Divit Devi,10.3,10,2023-01-28,Sirsa,Luthra LLC,No
+Amira Samra,59,391007.54,Ivana Tata,4.1,10,2018-03-22,Belgaum,Hegde-Saraf,No
+Renee Iyer,22,314542.44,Siya Sehgal,15.3,2,2020-07-30,Ozhukarai,"Edwin, Bobal and Chacko",Yes
+Nayantara Chokshi,63,387903.53,Jiya Shankar,1.9,14,2016-07-09,Bihar Sharif,"Chaudhuri, Sarraf and Garde",Yes
+Shaan Kapur,21,61857.15,Anvi Sheth,13.1,10,2017-01-10,Korba,"Dyal, Sastry and Thaman",Yes
+Neysa Chaudhry,60,153199.64,Jiya Ravel,2.9,1,2024-01-08,Bidar,"Raj, Khatri and Kale",No
+Taimur Ramaswamy,35,295640.44,Dhanuk Mandal,1.7,3,2021-10-06,Karnal,"Amble, Rama and Sankaran",Yes
+Farhan Krishnan,47,448313.78,Bhavin Choudhury,16.4,2,2015-12-13,Khora ,Jhaveri LLC,Yes
+Kimaya Dugar,49,434821.23,Dhanuk Chaudry,17.4,13,2021-05-24,Patna,Chhabra-Bhavsar,Yes
+Riya Dhawan,30,285823.11,Gatik Sastry,7.2,5,2020-09-13,Kavali,Contractor PLC,No
+Faiyaz Sule,39,145104.41,Aarav Shah,5.7,7,2019-05-05,Mau,"Ramakrishnan, Randhawa and Srivastava",Yes
+Yasmin Dutta,28,179437.47,Aradhya Jani,3.5,9,2016-03-23,Jhansi,Sridhar and Sons,Yes
+Umang Sastry,55,341377.58,Yashvi Sant,7.5,4,2016-11-23,Sagar,"Wali, Vyas and Sekhon",Yes
+Kiara Cherian,20,114539.24,Sana Bajaj,16,14,2018-09-02,Serampore,Sur-Lanka,Yes
+Nayantara Rao,55,13903.61,Oorja Bath,5,8,2023-09-21,Silchar,Sen-Barad,No
+Lavanya Krish,64,80205.21,Alisha Walia,17.6,1,2018-01-12,Jamnagar,"Sharma, Shenoy and Chowdhury",Yes
+Himmat Gara,40,424868.76,Shalv Varkey,15.2,10,2023-08-22,Jalandhar,Gala-Setty,No
+Trisha Khare,18,148479.05,Manjari Subramanian,10.4,10,2022-07-17,Pudukkottai,Dass-Comar,No
+Mahika Borde,27,494997.46,Divij Chandran,6.3,15,2019-04-21,Hapur,Kunda PLC,Yes
+Shayak Biswas,34,358541.34,Dhanush Suresh,16.1,13,2023-10-16,Mahbubnagar,"Sheth, Guha and Sharaf",No
+Alia Chaudhari,55,191847.5,Trisha Dada,13.5,14,2021-05-07,Gandhidham,"Sama, Rao and Mander",No
+Gokul Viswanathan,33,428864.91,Ahana  Barad,11.3,3,2023-10-03,Panvel,"Dugal, Hora and Mammen",Yes
+Tiya Lad,64,180227.79,Mehul Kaur,2.5,7,2018-03-10,Jamshedpur,Shenoy-Warrior,No
+Zara Saraf,61,456152.31,Amani Bhakta,8.9,1,2018-06-21,Rajkot,Bora-Batra,Yes
+Zain Dash,58,126212.95,Aayush Konda,18,6,2023-05-26,Darbhanga,Walia-Ben,Yes
+Zeeshan Krishnan,62,301624.83,Amani Sarma,5.2,3,2019-08-24,Ujjain,Ahuja-Sandhu,Yes
+Mehul Gopal,63,303352.03,Rania Taneja,12.5,11,2017-01-30,Tirupati,"Zachariah, Agate and Sidhu",No
+Yakshit Ganguly,27,340971.94,Hridaan Tiwari,19.4,3,2016-05-03,Jaunpur,"Sur, Dani and Dass",No
+Stuvan Shanker,61,19621.01,Divij Wagle,15.5,14,2023-10-14,Agartala,"Reddy, Gara and Taneja",Yes
+Anay Jhaveri,33,459122.99,Uthkarsh Chhabra,14.7,5,2024-02-11,Tumkur,"Subramanian, Dar and Shanker",Yes
+Ojas Mahajan,55,34146.11,Nishith Kari,15.1,12,2018-09-14,Tirunelveli,"Wadhwa, Badami and Dhaliwal",No
+Vivaan Kaul,58,224574.7,Aayush Dora,1.9,7,2018-01-01,Surendranagar Dudhrej,Talwar LLC,Yes
+Drishya Ramaswamy,19,308006.44,Ranbir Mall,8,9,2022-11-07,Delhi,Dugar Group,No
+Shalv Cherian,64,412017.63,Tarini Ahuja,4.3,15,2016-10-13,Mirzapur,"Gade, Devan and Sangha",Yes
+Vivaan Swaminathan,24,19022.62,Nitara Gera,19.6,2,2015-02-10,Anantapuram,Khare-Wali,Yes
+Aarav Swaminathan,30,159736.85,Taimur Krishna,1.2,4,2021-03-11,Gandhinagar,Hayre-Dutta,No
+Pranay Vig,55,383902.55,Zaina Sekhon,8.1,3,2023-11-07,Anantapur,Solanki and Sons,Yes
+Yasmin Kulkarni,32,168252.86,Hansh Saran,4.7,7,2019-11-02,Gopalpur,Sharma Inc,No
+Aaina Bajaj,53,308189.42,Shalv Mane,1.8,15,2018-11-12,Agartala,Gara-Edwin,Yes
+Pranay Kurian,55,42066.79,Anay Vala,14,11,2019-03-28,Pali,"Hans, Jaggi and Subramaniam",Yes
+Charvi Rajagopal,20,133061.47,Darshit Badal,10.3,8,2016-09-14,Katihar,Ghose-Bassi,No
+Onkar Ben,51,264086.72,Dhruv Sampath,11.9,1,2020-11-11,Muzaffarnagar,"Samra, Tank and Doshi",Yes
+Azad Mann,59,23546.6,Shayak Chadha,16.8,10,2020-04-25,Nandyal,Mani PLC,No
+Veer Wali,36,413874.24,Rati Chaudhry,7.6,6,2017-05-03,Tenali,Ramesh Ltd,Yes
+Alisha Luthra,45,310853.34,Bhavin Cheema,6.4,13,2024-07-21,Saharsa,"Chaudhry, Gade and Varty",No
+Lakshit Bhandari,55,81557.05,Urvi Tripathi,8,8,2020-05-20,Panvel,"Chahal, Rao and Kapur",Yes
+Gokul Srinivas,20,388448.95,Rhea Balay,18.3,13,2018-10-20,Asansol,Dugar-Aurora,Yes
+Sara Dixit,25,36300.78,Indranil Chand,3.9,7,2020-04-08,Bokaro,Chaudhari-Zacharia,No
+Shlok Biswas,52,384973.28,Akarsh Yogi,15.9,8,2015-12-13,Ramgarh,"Borah, Ghosh and Vig",No
+Hrishita Mannan,26,17337.22,Saanvi Kade,9.4,2,2023-08-11,Raurkela Industrial Township,Shenoy-Kale,No
+Romil Srinivasan,59,145616.35,Lakshit Dhingra,4.9,9,2019-09-24,Vasai-Virar,Edwin-Aurora,No
+Devansh Issac,29,196388.7,Eshani Venkatesh,10.4,2,2023-12-16,Gorakhpur,Chauhan PLC,No
+Siya Walla,34,428915.81,Hazel Cherian,3.2,7,2022-05-18,Raichur,"Sahota, Majumdar and Chahal",Yes
+Azad Swaminathan,61,201435.09,Romil Bassi,18.4,5,2022-04-05,Jamshedpur,"Krish, Hayre and Rajagopal",Yes
+Gatik Sidhu,39,111239.63,Shayak Wali,17.2,10,2023-10-14,Hapur,"Dugar, Sule and Issac",Yes
+Nakul Chakraborty,40,415722.78,Parinaaz Chawla,13.3,4,2016-04-28,Begusarai,Bassi LLC,Yes
+Vihaan Warrior,61,146084.49,Anahi Shroff,18,12,2020-04-08,Madurai,"Chatterjee, Kuruvilla and Dalal",Yes
+Krish Sarkar,46,208024.8,Rohan Subramanian,4.9,5,2024-12-13,Kolkata,Kumar PLC,No
+Zeeshan Shan,52,183286.49,Eva Bath,9.4,15,2025-01-07,Jaunpur,"Vaidya, Dhawan and Kanda",No
+Riaan Kar,38,457396.31,Ritvik Bath,8.3,10,2017-06-11,Jamnagar,Dutt LLC,No
+Vidur Badal,60,325689.12,Ivan Lal,18.3,6,2025-01-04,Kurnool,Goswami-Deep,Yes
+Divyansh Rege,27,240789.62,Jivika Virk,17.3,15,2024-10-12,Latur,Dayal-Dhingra,Yes
+Hazel Bajaj,52,411652.9,Zeeshan Luthra,15,5,2022-05-24,Agartala,Kant and Sons,Yes
+Nayantara Manda,63,489478.65,Madhup Ratti,18.2,4,2022-11-23,Pali,Saha-Chhabra,Yes
+Kimaya Doshi,61,488188.06,Samaira Basak,6.2,12,2017-12-19,Saharsa,Sane-Thaman,No
+Kartik Dugal,44,190946.95,Ahana  Sha,18,11,2018-05-01,Nadiad,Bera Ltd,No
+Zaina Gupta,60,334020.49,Mishti Ghose,10.5,12,2015-03-01,Patna,Dalal Ltd,No
+Saanvi Mangat,59,469447.18,Dhanuk Kumar,4.5,9,2023-02-03,Rohtak,Kadakia LLC,No
+Nayantara Sama,51,124300.43,Tiya Grewal,18.7,12,2017-08-24,Sri Ganganagar,"Vyas, Virk and Lad",No
+Biju Thaker,24,138484.12,Aniruddh Zachariah,10.3,3,2022-12-16,Dewas,Lad-Walla,Yes
+Miraan Doctor,35,247708.33,Ahana  Mangat,18,11,2015-03-03,Ramgarh,"Golla, Dey and Yohannan",Yes
+Jayesh Sanghvi,62,274589.72,Miraan Gulati,6.1,11,2018-06-09,Gwalior,Krishna Ltd,Yes
+Lavanya Bedi,61,369871.7,Saksham Madan,1.2,6,2018-02-21,Bidar,"Bava, Chakrabarti and Thaman",No
+Adira Basu,37,209282.04,Kashvi Divan,18.1,15,2021-10-06,Mathura,Grover and Sons,Yes
+Nirvaan Devan,32,61134.38,Ojas Lal,5.9,6,2021-03-06,Phagwara,Dhawan-Sunder,No
+Samar Gopal,42,256010.85,Miraan Handa,1.9,4,2016-11-18,Kanpur,Solanki-Bhattacharyya,Yes
+Bhavin Sood,34,209615.59,Vidur Dalal,7.5,8,2017-09-12,Aligarh,Dasgupta-Anne,No
+Ishita Mangal,40,489325.93,Chirag Kunda,15.8,12,2023-05-10,Miryalaguda,Kala-Ganesan,Yes
+Aaryahi Dada,25,44567.11,Kanav Badami,12.3,13,2024-12-30,Thane,Deshmukh PLC,No
+Samiha Goyal,32,399605.57,Pihu Bahl,13.2,13,2024-12-03,Korba,Wason PLC,Yes
+Saira Bhasin,51,164734.2,Ishaan Dhingra,16.9,3,2018-12-07,Jamnagar,"Uppal, Sur and Tandon",Yes
+Tejas Halder,23,282971.74,Vedika Sodhi,14.6,9,2020-06-17,Kalyan-Dombivli,Mahajan PLC,No
